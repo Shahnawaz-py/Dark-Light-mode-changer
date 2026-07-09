@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mode changer</title>
+
+    <style>
+.dark{
+    background-color: black;
+    color: white;
+}
+
+.light{
+    background-color: white;
+    color: black;
+}
+    </style>
+
+</head>
+<body>
+    <center><h1>Welcome to my Website</center></h1>
+    <center><button id="mode">Change Mode</button></center>
+
+<script>
+    
+let currMode = "light"
+let z = document.querySelector("#mode")
+let b = document.querySelector("body")
+z.addEventListener("click", function(){
+    if(currMode === "light"){
+    currMode = "dark";
+    b.classList.add("dark")
+    b.classList.remove("light")
+
+}else{
+    currMode = "light";
+    b.classList.add("light")
+    b.classList.remove("dark")
+}
+console.log(currMode);
+})
+
+</script>
+</body>
+</html>
