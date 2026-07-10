@@ -19,7 +19,7 @@ A simple **Mode Changer** project built using **HTML, CSS, and JavaScript**.
 
 ## ▶️ Run Project
 
-Open index.html in your browser and switch between modes.
+https://shahnawaz-py.github.io/Dark-Light-mode-changer/
 
 ## 📌 Purpose
 
